@@ -464,6 +464,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2315-count-asterisks](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2315-count-asterisks) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
