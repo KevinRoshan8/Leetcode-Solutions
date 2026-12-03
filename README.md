@@ -212,6 +212,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | ------- |
 | [0036-valid-sudoku](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0264-ugly-number-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
@@ -500,6 +501,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
@@ -540,6 +542,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0023-merge-k-sorted-lists](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0086-partition-list](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0086-partition-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0146-lru-cache](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0146-lru-cache) |
 ## Merge Sort
 |  |
 | ------- |
@@ -707,4 +710,8 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
