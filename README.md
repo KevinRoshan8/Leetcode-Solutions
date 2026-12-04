@@ -68,6 +68,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0623-add-one-row-to-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0623-add-one-row-to-tree) |
 | [0687-longest-univalue-path](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0968-binary-tree-cameras](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0968-binary-tree-cameras) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
@@ -126,6 +127,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0513-find-bottom-left-tree-value](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0623-add-one-row-to-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0623-add-one-row-to-tree) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
@@ -163,6 +165,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0646-maximum-length-of-pair-chain](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0692-top-k-frequent-words](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0731-my-calendar-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0731-my-calendar-ii) |
+| [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0875-koko-eating-bananas](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -562,6 +565,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0212-word-search-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0212-word-search-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0417-pacific-atlantic-water-flow](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
@@ -690,6 +694,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
+| [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 ## Shortest Path
 |  |
 | ------- |
