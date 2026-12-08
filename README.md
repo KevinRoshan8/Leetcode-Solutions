@@ -69,6 +69,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0513-find-bottom-left-tree-value](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0623-add-one-row-to-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0623-add-one-row-to-tree) |
+| [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0687-longest-univalue-path](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0687-longest-univalue-path) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
@@ -131,6 +132,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0417-pacific-atlantic-water-flow](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0513-find-bottom-left-tree-value](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0623-add-one-row-to-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0623-add-one-row-to-tree) |
+| [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
@@ -586,6 +588,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
+| [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [3310-remove-methods-from-project](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -707,6 +710,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
+| [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 ## Shortest Path
 |  |
