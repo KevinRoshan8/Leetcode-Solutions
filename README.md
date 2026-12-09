@@ -9,6 +9,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0144-binary-tree-preorder-traversal](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0901-online-stock-span](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
@@ -287,6 +288,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0007-reverse-integer](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0224-basic-calculator](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0264-ugly-number-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0313-super-ugly-number) |
 | [0477-total-hamming-distance](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0477-total-hamming-distance) |
@@ -480,6 +482,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0208-implement-trie-prefix-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0212-word-search-ii) |
+| [0224-basic-calculator](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0290-word-pattern](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0649-dota2-senate](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0649-dota2-senate) |
@@ -513,6 +516,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 ## Recursion
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0224-basic-calculator) |
 | [0486-predict-the-winner](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0486-predict-the-winner) |
 ## Game Theory
 |  |
