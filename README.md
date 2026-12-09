@@ -74,6 +74,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [0968-binary-tree-cameras](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0968-binary-tree-cameras) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1028-recover-a-tree-from-preorder-traversal) |
@@ -136,6 +137,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -590,6 +592,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [3310-remove-methods-from-project](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Sliding Window
@@ -712,6 +715,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0399-evaluate-division](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0399-evaluate-division) |
 | [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 ## Shortest Path
 |  |
 | ------- |
@@ -740,4 +744,12 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0146-lru-cache) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
