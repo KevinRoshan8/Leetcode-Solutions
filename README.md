@@ -83,6 +83,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1382-balance-a-binary-search-tree) |
+| [1462-course-schedule-iv](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -143,6 +144,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1462-course-schedule-iv](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [3310-remove-methods-from-project](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -602,6 +604,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0684-redundant-connection](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0684-redundant-connection) |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
 | [0886-possible-bipartition](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
+| [1462-course-schedule-iv](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1462-course-schedule-iv) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [3310-remove-methods-from-project](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Sliding Window
@@ -697,6 +700,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [1462-course-schedule-iv](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1462-course-schedule-iv) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
