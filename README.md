@@ -499,6 +499,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2301-match-substring-after-replacement](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2315-count-asterisks) |
