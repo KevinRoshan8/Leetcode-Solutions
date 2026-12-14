@@ -203,6 +203,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2029-stone-game-ix](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2029-stone-game-ix) |
 | [2079-watering-plants](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2079-watering-plants) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -457,6 +458,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1510-stone-game-iv](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1872-stone-game-viii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Heap (Priority Queue)
@@ -601,6 +603,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0417-pacific-atlantic-water-flow](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0827-making-a-large-island](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0827-making-a-large-island) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 ## Graph Theory
