@@ -14,6 +14,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1096-brace-expansion-ii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [2000-reverse-prefix-of-word](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
@@ -192,6 +193,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [1094-car-pooling](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1094-car-pooling) |
 | [1338-reduce-array-size-to-the-half](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1386-cinema-seat-allocation](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -583,6 +585,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [0732-my-calendar-iii](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0732-my-calendar-iii) |
 | [0901-online-stock-span](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Data Stream
 |  |
 | ------- |
