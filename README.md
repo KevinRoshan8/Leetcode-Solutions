@@ -338,6 +338,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -411,6 +412,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [3498-reverse-degree-of-a-string](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -547,6 +549,7 @@ A curated collection of my daily LeetCode solutions, documenting my problem-solv
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/KevinRoshan7/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting Sort
 |  |
